@@ -4,17 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ppigrf"
-version = "2.2.0-alpha"
+version = "2.2.0"
 authors = [
     { name = "Karl Laundal" }
 ]
 maintainers = [
-    { name = "Ashley Smith", email = "ashley.smith@ed.ac.uk" },
+    { name = "Ashley Smith", email = "ashley@mag.earth" },
 ]
 license = { file = "LICENSE" }
 description = "Pure Python IGRF"
 readme = "README.md"
-requires-python = ">=3.6"
+requires-python = ">=3.6.1"
 classifiers = [
     "License :: OSI Approved :: MIT License",
     "Topic :: Scientific/Engineering",
